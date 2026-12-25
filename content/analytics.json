@@ -1,12 +1,8 @@
 {
-  "totalVisits": 2136,
-  "todayVisits": 58,
-  "todayDate": "2026-12-24",
+  "totalVisits": 2137,
+  "todayVisits": 1,
+  "todayDate": "2026-12-25",
   "dailyStats": [
-    {
-      "date": "2026-10-27",
-      "visits": 55
-    },
     {
       "date": "2026-10-28",
       "visits": 48
@@ -122,7 +118,11 @@
     {
       "date": "2026-12-24",
       "visits": 58
+    },
+    {
+      "date": "2026-12-25",
+      "visits": 1
     }
   ],
-  "lastUpdated": "2026-12-24T17:13:19.252Z"
+  "lastUpdated": "2026-12-25T22:45:38.890Z"
 }
